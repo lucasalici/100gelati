@@ -46,6 +46,8 @@
   function indice(v) { $('#indice').hidden = !v; $('#menu').setAttribute('aria-expanded', String(v)); if (v) lista.querySelector('button').focus(); } $('#menu').addEventListener('click', () => indice(true)); $('#chiudi').addEventListener('click', () => indice(false));
   let tr = 0, wOld = innerWidth, hOld = innerHeight; addEventListener('resize', () => { clearTimeout(tr); tr = setTimeout(() => { if ((innerWidth !== wOld || Math.abs(innerHeight - hOld) > 60) && pag && !PAGINE[pag].fine) { wOld = innerWidth; hOld = innerHeight; parti = dividi(PAGINE[pag]); parte = Math.min(parte, parti.length - 1); scrivi(); } Palco.ridimensiona(); }, 150); }); document.addEventListener('visibilitychange', () => Suono.nascosta(document.hidden));
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => { });
+  /* se iOS lascia la pagina spostata dopo una rotazione o la comparsa delle barre, la riporta a zero */
+  const aPosto = () => { if (scrollX || scrollY) scrollTo(0, 0); }; ['scroll', 'orientationchange', 'pageshow'].forEach(e => addEventListener(e, () => { aPosto(); setTimeout(aPosto, 350); })); if (window.visualViewport) visualViewport.addEventListener('resize', aPosto);
   const daUrl = () => { const m = /^#p(\d+)$/.exec(location.hash); return m ? +m[1] : 0; }; addEventListener('hashchange', () => { if (daUrl() !== pag) apri(daUrl()); });
   (document.fonts ? Promise.race([document.fonts.load('500 20px Literata').then(() => document.fonts.load('40px "Young Serif"')), new Promise(r => setTimeout(r, 1500))]) : Promise.resolve()).then(() => apri(daUrl()), () => apri(daUrl()));
 })();
