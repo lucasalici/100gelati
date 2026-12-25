@@ -32,6 +32,10 @@ Le AI mi servono per provare, discutere e costruire.
 
 ## Licenza
 
-Il codice è con licenza MIT. La storia, i personaggi, i disegni, le immagini e la musica sono con tutti i diritti riservati. I campioni musicali e i caratteri hanno le licenze dei loro autori. Il dettaglio è nel file [LICENSE](LICENSE).
+Il codice è con licenza GPL-3.0 o successiva (file [LICENSE](LICENSE)).
+
+La storia (`storia.js`), i personaggi e le tavole (`gente.js`, `gente2.js`, `scene.js`, `scene2.js`, `scene3.js`), le immagini e la musica sono con licenza CC BY-SA 4.0 (file [LICENSE-CONTENUTI](LICENSE-CONTENUTI)). Se li riusi o li modifichi, devi citare l'autore e condividere il risultato con la stessa licenza.
+
+Fanno eccezione i campioni musicali (Salamander Grand Piano, CC BY 3.0; VSCO 2 Community Edition, CC0) e i caratteri (Literata e Young Serif, OFL), che hanno le licenze dei loro autori.
 
 Un progetto di [Luca Salici](https://www.lucasalici.it/).
