@@ -24,7 +24,7 @@ La musica utilizza campioni Salamander Grand Piano di Alexander Holm (CC BY 3.0)
 
 ## La filosofia
 
-Ogni progetto parte da idee mie. Poi le affido a diverse intelligenze artificiali generative per lo sviluppo delle applicazioni, mettendo a confronto approcci e soluzioni differenti.
+Ogni progetto parte da idee mie. Poi le propongo a diverse intelligenze artificiali generative per lo sviluppo delle applicazioni, mettendo a confronto approcci e soluzioni differenti.
 
 Le scelte editoriali e la direzione artistica restano sempre mie. E anche il gusto nel realizzare qualcosa che, da solo, non sarei riuscito a fare.
 
