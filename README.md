@@ -30,4 +30,8 @@ Le scelte editoriali e la direzione artistica restano mie. E anche il gusto nel 
 
 Le AI mi servono per provare, discutere e costruire.
 
+## Licenza
+
+Il codice è con licenza MIT. La storia, i personaggi, i disegni, le immagini e la musica sono con tutti i diritti riservati. I campioni musicali e i caratteri hanno le licenze dei loro autori. Il dettaglio è nel file [LICENSE](LICENSE).
+
 Un progetto di [Luca Salici](https://www.lucasalici.it/).
