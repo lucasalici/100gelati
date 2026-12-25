@@ -1,3 +1,5 @@
+[![Il castello dei 100 gelati con Pistacchio, Nocciola, Stracciatella, Fiordilatte e il piccolo Torrone](icone/anteprima.jpg)](https://lucasalici.github.io/100gelati/)
+
 # 100 gelati
 
 ### La storia della notte più calda nel Regno dei 100 Gelati
