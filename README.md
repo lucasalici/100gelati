@@ -10,11 +10,9 @@ Un libro illustrato interattivo per bambini e adulti. Una storia da leggere, asc
 
 ## Cosa fa
 
-- Racconta la storia della notte più calda nel Regno dei 100 Gelati.
-- Trasforma segni e grovigli in personaggi e tavole illustrate.
-- Permette di sfogliare il racconto, consultare l'indice e interagire con le scene.
-- Accompagna la lettura con musica per pianoforte e violino.
-- Offre controlli per attivare o disattivare l'ascolto.
+- Segni e grovigli diventano personaggi e tavole illustrate.
+- Il racconto si sfoglia, c'è l'indice e le scene reagiscono al tocco.
+- La musica è per pianoforte e violino e si può attivare o disattivare.
 
 ## Com'è fatto
 
