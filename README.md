@@ -8,6 +8,8 @@ Un libro illustrato interattivo per bambini e adulti. Una storia da leggere, asc
 
 **[Apri 100 gelati](https://lucasalici.github.io/100gelati/)**
 
+Versione 0.90
+
 ## Cosa fa
 
 - Segni e grovigli diventano personaggi e tavole illustrate.
