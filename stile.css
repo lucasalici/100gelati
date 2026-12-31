@@ -30,3 +30,5 @@ svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2.2;stroke
 @media (orientation:landscape) and (min-width:760px),(orientation:landscape) and (max-height:500px){#libro{max-width:none;grid-template:auto minmax(0,1fr)/42% minmax(0,1fr)}#alto{grid-column:1/3;grid-row:1}#cornice{grid-column:1/3;grid-row:2}#testo{grid-column:1;grid-row:2;z-index:1}#testo{align-self:start;padding:5vh 12px 0 4vw;font-size:clamp(17px,min(1.95vw,3.5vh),28px)}#testo h2{font-size:clamp(26px,3.2vw,46px)}.cop #testo{text-align:left;padding-top:clamp(0px,34vh - 116px,18vh)}.cop .scelte,.finale .scelte{justify-content:flex-start}.cop h1,.finale h1{font-size:clamp(40px,min(8vw,15vh),120px)}.scelte{margin-top:4px;gap:8px}.scelte button{min-height:44px;padding:0 18px;font-size:17px}.finale #testo{text-align:left}}
 @media (orientation:landscape) and (max-height:500px){#avanti{height:calc(130px + var(--sb));padding-bottom:calc(14px + var(--sb))}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.firma{margin-top:10px;font-size:14px;text-align:center}.firma a{color:inherit;text-underline-offset:2px;padding:8px 0}
